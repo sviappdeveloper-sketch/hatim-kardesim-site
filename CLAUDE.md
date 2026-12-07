@@ -13,3 +13,6 @@ Hatim Kardeşim'in eski web sayfaları (gizlilik, hesap silme, şifre, indir). A
 - Geliştirici adı her yerde tam olarak "Svi App Developer" yazılır.
 - Mevcut sayfa ve linkler silinmez.
 - Her çalışmadan sonra bu dosya güncellenip pushlanır.
+
+## Son işlemler
+- 2026-12-07: Gemini işçi düzeni kuruldu: `AGENTS.md`, `GEMINI.md`, `docs/ARCHITECTURE.md` eklendi. Claude mimar; işler `gemini-task` etiketli issue olarak (İngilizce) açılır, Gemini/Jules `gemini/` ile başlayan dalda PR açar, Claude inceler, kullanıcı birleştirir. Mimari değişince `docs/ARCHITECTURE.md` de güncellenir.
